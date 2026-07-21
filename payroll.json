@@ -1,0 +1,11 @@
+{
+    "users": [
+        {
+            "username": "admin",
+            "password": "scrypt:32768:8:1$kvU3XamzswLNYGho$176d24b866ddce57c9fd09c90fb267510bce2d2ee322db519421e68a2f396d8b31f20adf8035ea4e2e96ee11b6edbda8b95a37d56342a9774eb7f8fbd21ee8ab",
+            "role": "admin"
+        }
+    ],
+    "employees": [],
+    "payments": []
+}
